@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "video-editing-ai-mcp"
-version = "1.0.9"
+version = "1.0.10"
 readme = "README.md"
 description = "Video Editing Ai MCP server. Tools: split scenes, generate subtitles, thumbnail data. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,4 +25,5 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+video-editing-ai-mcp = "server:main"
 video_editing_ai_mcp = "server:main"
